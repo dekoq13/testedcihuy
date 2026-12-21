@@ -24,23 +24,22 @@ Aplikasi berbasis CLI (*Command Line Interface*) ini dibangun menggunakan pendek
 - **Filter Kelulusan:** Tampilkan daftar mahasiswa yang lulus dan tidak lulus.
 
 ## Struktur Repository
+## Struktur Repository
 
-```text
-.
 ├── main.py              # Menu utama (loop 1-10) dan orkestrasi CLI
 ├── operasi_data.py      # Validasi, perhitungan NA/grade/status, dan CRUD
 ├── algoritma.py         # Linear Search, pencarian nama, dan Insertion Sort
 ├── statistik.py         # Perhitungan dan tampilan statistik manual
 ├── README.md
 └── docs/
-    └── laporan.md       # Penjelasan fitur, analisis algoritma, & kontribusi ```
-    
-##Cara Menjalankan / Clone Project
-##1. Clone repository:
+    └── laporan.md       # Penjelasan fitur, analisis algoritma, & kontribusi
+
+## Cara Menjalankan / Clone Project
+## 1. Clone repository:
 git clone <URL_REPOSITORY_KELOMPOK>
 cd <NAMA_FOLDER_PROJECT>
-##2. Pastikan Python 3 sudah terpasang (tidak perlu instalasi package tambahan).
+## 2. Pastikan Python 3 sudah terpasang (tidak perlu instalasi package tambahan).
 Jalankan aplikasi:
 python3 main.py
 
-![image alt](https://github.com/dekoq13/testedcihuy/blob/7a58801b482959e4ba5020b44ea7b2c6c8522caa/Screenshot.png)
+![Screenshot Menu Utama](screenshot.png)
