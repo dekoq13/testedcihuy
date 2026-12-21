@@ -33,7 +33,7 @@ Aplikasi berbasis CLI (*Command Line Interface*) ini dibangun menggunakan pendek
 ├── statistik.py         # Perhitungan dan tampilan statistik manual
 ├── README.md
 └── docs/
-    └── laporan.md       # Penjelasan fitur, analisis algoritma, & kontribusi
+    └── laporan.md       # Penjelasan fitur, analisis algoritma, & kontribusi ```
     
 ##Cara Menjalankan / Clone Project
 ##1. Clone repository:
