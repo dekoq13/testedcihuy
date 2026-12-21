@@ -43,3 +43,4 @@ Jalankan aplikasi:
 python3 main.py
 
 ![Screenshot Menu Utama](https://github.com/dekoq13/testedcihuy/blob/093fac34dae0096ed7580e37a59f662cea7bc8f8/Screenshot.png)
+![ss ke 2](https://github.com/dekoq13/testedcihuy/blob/396df0f062fec45b1941edd45d77778a77add067/Screenshot2.png)
