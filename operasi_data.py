@@ -1,3 +1,14 @@
+def input_nim(label="NIM"):
+    while True:
+        nim = input(f"{label} (angka saja): ").strip()
+        if nim == "":
+            print("Error: NIM tidak boleh kosong.")
+        elif not nim.isdigit():
+            print("Error: NIM harus berupa angka saja (tanpa huruf, spasi, atau simbol).")
+        else:
+            return nim
+
+
 def input_nilai(label):
     while True:
         teks = input(f"{label} (0-100): ").strip()
@@ -71,10 +82,8 @@ def tampilkan_daftar(data, judul="Daftar Data Mahasiswa"):
 def tambah_mahasiswa(data):
     print("\n=== Tambah Data Mahasiswa ===")
     while True:
-        nim = input("NIM: ").strip()
-        if nim == "":
-            print("Error: NIM tidak boleh kosong.")
-        elif nim_sudah_ada(data, nim):
+        nim = input_nim("NIM")
+        if nim_sudah_ada(data, nim):
             print("Error: NIM sudah terdaftar, gunakan NIM lain.")
         else:
             break
@@ -101,7 +110,7 @@ def ubah_nilai(data, fungsi_cari_nim):
         print("Belum ada data mahasiswa.")
         return
 
-    nim = input("Masukkan NIM mahasiswa yang akan diubah: ").strip()
+    nim = input_nim("Masukkan NIM mahasiswa yang akan diubah")
     idx, perbandingan = fungsi_cari_nim(data, nim)
     if idx == -1:
         print(f"Mahasiswa dengan NIM '{nim}' tidak ditemukan ({perbandingan} perbandingan).")
@@ -125,7 +134,7 @@ def hapus_mahasiswa(data, fungsi_cari_nim):
         print("Belum ada data mahasiswa.")
         return
 
-    nim = input("Masukkan NIM mahasiswa yang akan dihapus: ").strip()
+    nim = input_nim("Masukkan NIM mahasiswa yang akan dihapus")
     idx, perbandingan = fungsi_cari_nim(data, nim)
     if idx == -1:
         print(f"Mahasiswa dengan NIM '{nim}' tidak ditemukan ({perbandingan} perbandingan).")

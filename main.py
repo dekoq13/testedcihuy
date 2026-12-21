@@ -4,6 +4,7 @@ from operasi_data import (
     cetak_header_tabel,
     filter_kelulusan,
     hapus_mahasiswa,
+    input_nim,
     tambah_mahasiswa,
     tampilkan_daftar,
     ubah_nilai,
@@ -22,7 +23,7 @@ def menu_cari_mahasiswa(data):
     pilihan = input("Pilih metode (1/2): ").strip()
 
     if pilihan == "1":
-        target = input("Masukkan NIM: ").strip()
+        target = input_nim("Masukkan NIM")
         idx, perbandingan = cari_nim_linear(data, target)
         print(f"Jumlah perbandingan dilakukan: {perbandingan}")
         if idx != -1:

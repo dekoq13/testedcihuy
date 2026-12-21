@@ -35,3 +35,12 @@ Aplikasi berbasis CLI (*Command Line Interface*) ini dibangun menggunakan pendek
 └── docs/
     └── laporan.md       # Penjelasan fitur, analisis algoritma, & kontribusi
     
+##Cara Menjalankan / Clone Project
+##1. Clone repository:
+git clone <URL_REPOSITORY_KELOMPOK>
+cd <NAMA_FOLDER_PROJECT>
+##2. Pastikan Python 3 sudah terpasang (tidak perlu instalasi package tambahan).
+Jalankan aplikasi:
+python3 main.py
+
+![image alt]()
