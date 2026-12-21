@@ -43,4 +43,4 @@ cd <NAMA_FOLDER_PROJECT>
 Jalankan aplikasi:
 python3 main.py
 
-![image alt]()
+![image alt](https://github.com/dekoq13/testedcihuy/blob/7a58801b482959e4ba5020b44ea7b2c6c8522caa/Screenshot.png)
